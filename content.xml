@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605091610576BJ212</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260509161057FLL1R4</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>AVENTURA EN LA JUNGLA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Situación de Aprendizaje. Educación Infantil (4 años)  “Descubrimos los animales de la jungla a través del juego, la exploración y las tecnologías digitales.”</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Vanessa María González Fernández</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de Aprendizaje. Educación Infantil (4 años)  “Descubrimos los animales de la jungla a través del juego, la exploración y las tecnologías digitales.”</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778328781559</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>64fbdf05-ae3b-4fbf-9c9d-8a64aa612acc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PRESENTACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>64fbdf05-ae3b-4fbf-9c9d-8a64aa612acc</odePageId>
+      <odeBlockId>block-1778328926465-t1x41etp5</odeBlockId>
+      <blockName>Presentación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>64fbdf05-ae3b-4fbf-9c9d-8a64aa612acc</odePageId>
+          <odeBlockId>block-1778328926465-t1x41etp5</odeBlockId>
+          <odeIdeviceId>idevice-1778328926462-vzj5222o0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/animales-salvajes-escena-jungla-estilo-infantil-vector_18981-984.jpg" width="626" height="401" alt="" /></p>
+<p><strong>“Aventura en la jungla”</strong> es una situación de aprendizaje dirigida al alumnado de 4 años de Educación Infantil, en la que los niños y niñas descubrirán diferentes animales salvajes y su entorno a través del juego, la exploración y actividades manipulativas.</p>
+<p>La propuesta integra metodologías activas y herramientas digitales como Padlet, Genially, Canva y Kahoot, favoreciendo la participación, la creatividad y el trabajo cooperativo de forma adaptada a la etapa infantil.</p>
+<p><a href="https://drive.google.com/file/d/1A30peWilkW2Sy-bQ7xYe2fbog3wYVaQG/view?usp=sharing" target="_blank" rel="noopener" title="">Presentación y descripción del proyecto</a></p>
+<p><a href="https://canva.link/k5wyjwb7uecgdsr" target="_blank" rel="noopener" title="">Protección de datos personales</a></p>
+<p><a href="https://drive.google.com/file/d/1xTbVNSfazu0f1Dtmcsx-W63EIMC5aiR7/view" target="_blank" rel="noopener" title="">Herramientas de curación de contenidos</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778328926462-vzj5222o0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/animales-salvajes-escena-jungla-estilo-infantil-vector_18981-984.jpg\" width=\"626\" height=\"401\" alt=\"\" /></p>\n<p><strong>“Aventura en la jungla”</strong> es una situación de aprendizaje dirigida al alumnado de 4 años de Educación Infantil, en la que los niños y niñas descubrirán diferentes animales salvajes y su entorno a través del juego, la exploración y actividades manipulativas.</p>\n<p>La propuesta integra metodologías activas y herramientas digitales como Padlet, Genially, Canva y Kahoot, favoreciendo la participación, la creatividad y el trabajo cooperativo de forma adaptada a la etapa infantil.</p>\n<p><a href=\"https://drive.google.com/file/d/1A30peWilkW2Sy-bQ7xYe2fbog3wYVaQG/view?usp=sharing\" target=\"_blank\" rel=\"noopener\" title=\"\">Presentación y descripción del proyecto</a></p>\n<p><a href=\"https://canva.link/k5wyjwb7uecgdsr\" target=\"_blank\" rel=\"noopener\" title=\"\">Protección de datos personales</a></p>\n<p><a href=\"https://drive.google.com/file/d/1xTbVNSfazu0f1Dtmcsx-W63EIMC5aiR7/view\" target=\"_blank\" rel=\"noopener\" title=\"\">Herramientas de curación de contenidos</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778328341518-xwxcnj0t1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿QUÉ VAMOS A APRENDER?</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿QUÉ VAMOS A APRENDER?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778328341518-xwxcnj0t1</odePageId>
+      <odeBlockId>block-1778329274185-4xvt28r6h</odeBlockId>
+      <blockName>¿Qué vamos a aprender?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778328341518-xwxcnj0t1</odePageId>
+          <odeBlockId>block-1778329274185-4xvt28r6h</odeBlockId>
+          <odeIdeviceId>idevice-1778329274182-riqzqx44k</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Qué vamos a aprender?<br />🦁 Conocer animales de la jungla<br />🐘 Escuchar sonidos de animales<br />🍌 Descubrir qué comen y dónde viven<br />🎨 Crear nuestra propia jungla<br />👧👦 Jugar y trabajar en equipo<br />💻 Utilizar la pizarra digital y juegos interactivos</p>
+<p><img src="{{context_path}}/content/resources/images (3).jpg" width="350" height="350" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778329274182-riqzqx44k","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Qué vamos a aprender?<br />🦁 Conocer animales de la jungla<br />🐘 Escuchar sonidos de animales<br />🍌 Descubrir qué comen y dónde viven<br />🎨 Crear nuestra propia jungla<br />👧👦 Jugar y trabajar en equipo<br />💻 Utilizar la pizarra digital y juegos interactivos</p>\n<p><img src=\"{{context_path}}/content/resources/images (3).jpg\" width=\"350\" height=\"350\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778328352039-f1qb7syhw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ACTIVIDADES </pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDADES </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778328352039-f1qb7syhw</odePageId>
+      <odeBlockId>block-1778329567672-o3z2n9icq</odeBlockId>
+      <blockName>Actividades</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778328352039-f1qb7syhw</odePageId>
+          <odeBlockId>block-1778329567672-o3z2n9icq</odeBlockId>
+          <odeIdeviceId>idevice-1778329567669-pu3sv475w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante esta aventura descubriremos animales de la jungla a través de juegos, actividades manipulativas y herramientas digitales adaptadas a Infantil.</p>
+<p>🌿 ACTIVIDAD 1 — VAMOS A LA JUNGLA<br />🦁 Observamos imágenes y escuchamos sonidos de animales.</p>
+<p>👥 Gran grupo<br />💻 Padlet + PDI</p>
+<p><a href="https://padlet.com/vgonfer971/aventura-en-la-jungla-p2azqfizp62tfush" title="Padlet aventura en la jungla" target="_blank" rel="noopener">Padlet "Aventura en la jungla"</a></p>
+<p>🐒 ACTIVIDAD 2 — CONOCEMOS ANIMALES<br />🐘 Aprendemos características y nombres de animales salvajes.</p>
+<p>👥 Gran grupo / pequeño grupo<br />💻 Genially / Canva</p>
+<p><a href="https://genially.com/es/?v=D" target="_blank" rel="noopener" title="">Genially</a></p>
+<p><a href="https://www.canva.com/" target="_blank" rel="noopener" title="">Canva</a></p>
+<p>🍌 ACTIVIDAD 3 — ¿QUÉ COMEN Y DÓNDE VIVEN?<br />🦓 Clasificamos animales según su alimentación y hábitat.</p>
+<p>👥 Pequeño grupo<br />💻 Vídeos + PDI</p>
+<p>🐯 ACTIVIDAD 4 — JUGAMOS A SER ANIMALES<br />🐵 Imitamos movimientos y sonidos mediante dramatización.</p>
+<p>👥 Gran grupo<br />📍 Aula / psicomotricidad</p>
+<p>🎨 ACTIVIDAD 5 — CREAMOS NUESTRA JUNGLA<br />🌿 Realizamos una creación plástica cooperativa.</p>
+<p>👥 Pequeño grupo<br />💻 Canva (docente)</p>
+<p>🎮 ACTIVIDAD 6 — KAHOOT FINAL<br />🦁 Juego de repaso sobre los animales aprendidos.</p>
+<p>👥 Gran grupo<br />💻 Kahoot</p>
+<p><a href="https://kahoot.it/" target="_blank" rel="noopener" title="">Kahoot</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778329567669-pu3sv475w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante esta aventura descubriremos animales de la jungla a través de juegos, actividades manipulativas y herramientas digitales adaptadas a Infantil.</p>\n<p>🌿 ACTIVIDAD 1 — VAMOS A LA JUNGLA<br />🦁 Observamos imágenes y escuchamos sonidos de animales.</p>\n<p>👥 Gran grupo<br />💻 Padlet + PDI</p>\n<p><a href=\"https://padlet.com/vgonfer971/aventura-en-la-jungla-p2azqfizp62tfush\" title=\"Padlet aventura en la jungla\" target=\"_blank\" rel=\"noopener\">Padlet \"Aventura en la jungla\"</a></p>\n<p>🐒 ACTIVIDAD 2 — CONOCEMOS ANIMALES<br />🐘 Aprendemos características y nombres de animales salvajes.</p>\n<p>👥 Gran grupo / pequeño grupo<br />💻 Genially / Canva</p>\n<p><a href=\"https://genially.com/es/?v=D\" target=\"_blank\" rel=\"noopener\" title=\"\">Genially</a></p>\n<p><a href=\"https://www.canva.com/\" target=\"_blank\" rel=\"noopener\" title=\"\">Canva</a></p>\n<p>🍌 ACTIVIDAD 3 — ¿QUÉ COMEN Y DÓNDE VIVEN?<br />🦓 Clasificamos animales según su alimentación y hábitat.</p>\n<p>👥 Pequeño grupo<br />💻 Vídeos + PDI</p>\n<p>🐯 ACTIVIDAD 4 — JUGAMOS A SER ANIMALES<br />🐵 Imitamos movimientos y sonidos mediante dramatización.</p>\n<p>👥 Gran grupo<br />📍 Aula / psicomotricidad</p>\n<p>🎨 ACTIVIDAD 5 — CREAMOS NUESTRA JUNGLA<br />🌿 Realizamos una creación plástica cooperativa.</p>\n<p>👥 Pequeño grupo<br />💻 Canva (docente)</p>\n<p>🎮 ACTIVIDAD 6 — KAHOOT FINAL<br />🦁 Juego de repaso sobre los animales aprendidos.</p>\n<p>👥 Gran grupo<br />💻 Kahoot</p>\n<p><a href=\"https://kahoot.it/\" target=\"_blank\" rel=\"noopener\" title=\"\">Kahoot</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778328359614-fik6q6mfe</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LÍNEA TEMPORAL</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778328359614-fik6q6mfe</odePageId>
+      <odeBlockId>block-1778333249146-rebx1j425</odeBlockId>
+      <blockName>Línea temporal</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778328359614-fik6q6mfe</odePageId>
+          <odeBlockId>block-1778333249146-rebx1j425</odeBlockId>
+          <odeIdeviceId>idevice-1778333249143-yasq20lb2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Las actividades se desarrollarán de forma flexible y adaptada a las necesidades del alumnado durante las diferentes semanas de la situación de aprendizaje.</p>
+<p><a href="https://canva.link/vmwl6zfaa4jk8a5" target="_blank" rel="noopener" title="">Línea temporal</a></p>
+<p><img src="{{context_path}}/content/resources/images (4).jpg" width="225" height="225" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778333249143-yasq20lb2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Las actividades se desarrollarán de forma flexible y adaptada a las necesidades del alumnado durante las diferentes semanas de la situación de aprendizaje.</p>\n<p><a href=\"https://canva.link/vmwl6zfaa4jk8a5\" target=\"_blank\" rel=\"noopener\" title=\"\">Línea temporal</a></p>\n<p><img src=\"{{context_path}}/content/resources/images (4).jpg\" width=\"225\" height=\"225\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778328371593-pdo13xh4a</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>EVALUACIÓN </pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778328371593-pdo13xh4a</odePageId>
+      <odeBlockId>block-1778333448195-9xn29lby6</odeBlockId>
+      <blockName>Evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778328371593-pdo13xh4a</odePageId>
+          <odeBlockId>block-1778333448195-9xn29lby6</odeBlockId>
+          <odeIdeviceId>idevice-1778333448191-gjrdqsmvu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La evaluación será global, continua y formativa, adaptada al alumnado de 4 años y basada principalmente en la observación directa.</p>
+<p><a href="https://drive.google.com/file/d/14ZInewurVBTRlv_OjJNqquJRMB83beOZ/view" target="_blank" rel="noopener" title="">Evaluación general de la SDA</a></p>
+<p>INSTRUMENTO 1 - LISTA DE COTEJO</p>
+<p>Se utilizará para observar la participación, la expresión oral, la colaboración y el uso guiado de herramientas digitales.</p>
+<p><a href="https://canva.link/r5gfzjqtgvf6h2q" target="_blank" rel="noopener" title="">Lista de cotejo</a></p>
+<p>INSTRUMENTO  - DIANA DE AUTOEVALUACIÓN</p>
+<p>Permitirá al alumnado expresar cómo se ha sentido durante las actividades de manera visual y sencilla.</p>
+<p><a href="https://canva.link/uygxffzyomqc0hm" target="_blank" rel="noopener" title="">Diana de autoevaluación</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778333448191-gjrdqsmvu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La evaluación será global, continua y formativa, adaptada al alumnado de 4 años y basada principalmente en la observación directa.</p>\n<p><a href=\"https://drive.google.com/file/d/14ZInewurVBTRlv_OjJNqquJRMB83beOZ/view\" target=\"_blank\" rel=\"noopener\" title=\"\">Evaluación general de la SDA</a></p>\n<p>INSTRUMENTO 1 - LISTA DE COTEJO</p>\n<p>Se utilizará para observar la participación, la expresión oral, la colaboración y el uso guiado de herramientas digitales.</p>\n<p><a href=\"https://canva.link/r5gfzjqtgvf6h2q\" target=\"_blank\" rel=\"noopener\" title=\"\">Lista de cotejo</a></p>\n<p>INSTRUMENTO  - DIANA DE AUTOEVALUACIÓN</p>\n<p>Permitirá al alumnado expresar cómo se ha sentido durante las actividades de manera visual y sencilla.</p>\n<p><a href=\"https://canva.link/uygxffzyomqc0hm\" target=\"_blank\" rel=\"noopener\" title=\"\">Diana de autoevaluación</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778328379909-1d604jybd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778328379909-1d604jybd</odePageId>
+      <odeBlockId>block-1778334077878-mgjlv03e6</odeBlockId>
+      <blockName>Guía didáctica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778328379909-1d604jybd</odePageId>
+          <odeBlockId>block-1778334077878-mgjlv03e6</odeBlockId>
+          <odeIdeviceId>idevice-1778334077876-uoxfygxk6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta situación de aprendizaje integra metodologías activas y herramientas digitales adaptadas a Educación Infantil.</p>
+<p><a href="https://drive.google.com/file/d/1iqt-S71ig44eqBH68syQdIf-Ent7ml-B/view" target="_blank" rel="noopener" title="">Asociación de criterios y actividades/tareas</a></p>
+<p></p>
+<p>Las actividades se desarrollan desde un enfoque globalizado, inclusivo y basado en el Diseño Universal para el Aprendizaje (DUA), favoreciendo la participación de todo el alumnado.</p>
+<p><img src="{{context_path}}/content/resources/collection-cute-wild-animals-world-600nw-2442887253.jpg" width="600" height="349" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778334077876-uoxfygxk6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta situación de aprendizaje integra metodologías activas y herramientas digitales adaptadas a Educación Infantil.</p>\n<p><a href=\"https://drive.google.com/file/d/1iqt-S71ig44eqBH68syQdIf-Ent7ml-B/view\" target=\"_blank\" rel=\"noopener\" title=\"\">Asociación de criterios y actividades/tareas</a></p>\n<p></p>\n<p>Las actividades se desarrollan desde un enfoque globalizado, inclusivo y basado en el Diseño Universal para el Aprendizaje (DUA), favoreciendo la participación de todo el alumnado.</p>\n<p><img src=\"{{context_path}}/content/resources/collection-cute-wild-animals-world-600nw-2442887253.jpg\" width=\"600\" height=\"349\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778328392081-cfy5rw4rx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SEGURIDAD DIGITAL</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SEGURIDAD DIGITAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778328392081-cfy5rw4rx</odePageId>
+      <odeBlockId>block-1778334430739-ah4f7uzkt</odeBlockId>
+      <blockName>Seguridad Digital</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778328392081-cfy5rw4rx</odePageId>
+          <odeBlockId>block-1778334430739-ah4f7uzkt</odeBlockId>
+          <odeIdeviceId>idevice-1778334430736-c6k0r7yur</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el aula utilizamos las tecnologías digitales siempre acompañados de la maestra.</p>
+<p>Aprendemos a:</p>
+<ul style="list-style-type: circle;">
+<li>cuidar los dispositivos,</li>
+<li>respetar las imágenes y trabajos,</li>
+<li>pedir ayuda cuando la necesitamos,</li>
+<li>y utilizar internet de forma segura y responsable.</li>
+</ul>
+<p><img src="{{context_path}}/content/resources/images (5).jpg" width="394" height="626" alt="" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778334430736-c6k0r7yur","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el aula utilizamos las tecnologías digitales siempre acompañados de la maestra.</p>\n<p>Aprendemos a:</p>\n<ul style=\"list-style-type: circle;\">\n<li>cuidar los dispositivos,</li>\n<li>respetar las imágenes y trabajos,</li>\n<li>pedir ayuda cuando la necesitamos,</li>\n<li>y utilizar internet de forma segura y responsable.</li>\n</ul>\n<p><img src=\"{{context_path}}/content/resources/images (5).jpg\" width=\"394\" height=\"626\" alt=\"\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778328400419-843jj6k9o</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778328400419-843jj6k9o</odePageId>
+      <odeBlockId>block-1778334605583-fl2xzh79g</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778328400419-843jj6k9o</odePageId>
+          <odeBlockId>block-1778334605583-fl2xzh79g</odeBlockId>
+          <odeIdeviceId>idevice-1778334605580-xylu00swc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>👩‍🏫 Autora: Tu nombre</p>
+<p>📚 Situación de Aprendizaje:<br />“Aventura en la jungla”</p>
+<p>🏫 Educación Infantil – 4 años</p>
+<p>💻 Herramientas utilizadas:</p>
+<p>Canva<br />Genially<br />Padlet<br />Kahoot<br />eXeLearning<br />📖 Licencia:<br />Creative Commons BY-NC-SA</p>
+<p>🖼️ Recursos visuales:<br />Imágenes y materiales libres de derechos o elaborados para uso educativo.</p>
+<p><a href="https://drive.google.com/file/d/1mwspCyT43mRhkHiPvTIt2m1A7uXHTR3A/view?usp=sharing" target="_blank" title="" rel="noopener">📥 Descargar archivo editable del proyecto</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778334605580-xylu00swc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>👩‍🏫 Autora: Tu nombre</p>\n<p>📚 Situación de Aprendizaje:<br />“Aventura en la jungla”</p>\n<p>🏫 Educación Infantil – 4 años</p>\n<p>💻 Herramientas utilizadas:</p>\n<p>Canva<br />Genially<br />Padlet<br />Kahoot<br />eXeLearning<br />📖 Licencia:<br />Creative Commons BY-NC-SA</p>\n<p>🖼️ Recursos visuales:<br />Imágenes y materiales libres de derechos o elaborados para uso educativo.</p>\n<p><a href=\"https://drive.google.com/file/d/1mwspCyT43mRhkHiPvTIt2m1A7uXHTR3A/view?usp=sharing\" target=\"_blank\" title=\"\" rel=\"noopener\">📥 Descargar archivo editable del proyecto</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
